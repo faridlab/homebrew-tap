@@ -1,28 +1,28 @@
 class Orcargo < Formula
   desc "Checks, runs and safely updates Docker Compose stacks"
   homepage "https://github.com/faridlab/orcargo"
-  version "0.6.0"
+  version "0.7.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/faridlab/orcargo/releases/download/v0.6.0/orcargo-aarch64-apple-darwin.tar.gz"
-      sha256 "68638f2a0ea01d193aae9d6ff3892c6ee6f6519fb0579746a6b2fa9ed57bbf75"
+      url "https://github.com/faridlab/orcargo/releases/download/v0.7.0/orcargo-aarch64-apple-darwin.tar.gz"
+      sha256 "635c1d50a62e33f552f03ea403342edf59de6389e03f01a6a110fab3b1d6daa3"
     end
     on_intel do
-      url "https://github.com/faridlab/orcargo/releases/download/v0.6.0/orcargo-x86_64-apple-darwin.tar.gz"
-      sha256 "fb2b42fc80759d5e7c5b67b44ca4b48f94d4cefde4e510cd4082319b5d2798f8"
+      url "https://github.com/faridlab/orcargo/releases/download/v0.7.0/orcargo-x86_64-apple-darwin.tar.gz"
+      sha256 "8011958596276ca0bc5090cae34bd555c8f9b6180b8ac7c8bee9257ddc49a0e7"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/faridlab/orcargo/releases/download/v0.6.0/orcargo-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "7c022fc4c450253e18d8e8a34c4f0a6c219bdc9e377b56d8972072dedfdd01ab"
+      url "https://github.com/faridlab/orcargo/releases/download/v0.7.0/orcargo-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "312b623ed52b6a13003cd01c24f2cd9934fd85f59a59c2cb9bcd6d209d72275f"
     end
     on_intel do
-      url "https://github.com/faridlab/orcargo/releases/download/v0.6.0/orcargo-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "efa70b03ac480a437e5e7c66d834b34acbae1d5257cb882a223e10f0fa090f9f"
+      url "https://github.com/faridlab/orcargo/releases/download/v0.7.0/orcargo-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "0933669d5a55253990b5ac3a13f15c98546b1fb1a226635382d3fcc14b8beb4b"
     end
   end
 
