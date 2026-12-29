@@ -5,8 +5,8 @@
 # The release workflow fills in VERSION and SHA256 for each tagged release;
 # this file in the repository is the template.
 cask "dit" do
-  version "0.20.2"
-  sha256 "6283e269b31b89b12fab0beecccf557ce042ca84dcd1a527cacc3f5da1becffb"
+  version "0.22.0"
+  sha256 "25c035a5c1931d1ccdb2fda696b35515c0bbd47f5df2adfef5bca3347cf6f627"
 
   url "https://github.com/faridlab/dit/releases/download/v#{version}/DIT-macos.zip"
   name "DIT"
